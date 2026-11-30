@@ -53,7 +53,7 @@ This means your app can be completely closed, and the geofence will still fire a
 
 ### 🔗 Ready to build location-aware apps?
 
-[![Get API](https://img.shields.io/badge/📍_GET_API-0F2027?style=for-the-badge&logoColor=white)](https://share.google/xVhvgV5ypR8z2Dkln)
+[![Get API](https://img.shields.io/badge/📍_GET_API-0F2027?style=for-the-badge&logoColor=white)](https://share.google/XoAwUhfE9n5Vi62v9)
 
 </div>
 
@@ -84,7 +84,7 @@ Additionally, the PostGIS database allows us to run spatial queries. If a user e
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/xVhvgV5ypR8z2Dkln)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-00B4DB?style=for-the-badge&logoColor=white)](https://share.google/XoAwUhfE9n5Vi62v9)
 
 </div>
 
@@ -137,7 +137,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start building location-aware apps today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/xVhvgV5ypR8z2Dkln)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-00E676?style=for-the-badge&logoColor=black)](https://share.google/XoAwUhfE9n5Vi62v9)
 
 <sub>Crafted with precision and ❤️ by the Google Maps Geofencing API community</sub>
 
